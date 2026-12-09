@@ -1,0 +1,3 @@
+* text=auto eol=lf
+cross/out/* binary
+*.pdf binary

@@ -1,0 +1,16 @@
+# only the listed files and folders are tracked
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/Makefile
+!/CMakeLists.txt
+!/src/
+!/tests/
+!/tools/
+!/bench/
+!/docs/
+!/cross/
+/cross/out/*
+!/cross/out/streml
+!/cross/out/streml_avx512
